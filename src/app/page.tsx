@@ -20,6 +20,14 @@ const projects = [
     projectUrl: "https://bloguniversel.onrender.com/",
     githubUrl: "https://github.com/Bboyy99/BlogUniversel",
   },
+  {
+    title: "Notes App",
+    description: "A notes app simulating IOS notes app.",
+    technologies: ["React", "Vite", "PostgreSQL", "Vercel (frontend)", "Render (backend)"],
+    imageUrl: "/images/notesapp.jpeg",
+    projectUrl: "https://notesapp-xi-three.vercel.app/",
+    githubUrl: "https://github.com/Bboyy99/notesapp",
+  },
   // Add more projects...
 ];
 
