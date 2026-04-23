@@ -1,0 +1,17 @@
+{
+  "name": "Brandon Portfolio",
+  "short_name": "Brandon",
+  "description": "Software developer portfolio showcasing modern web projects.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#4f46e5",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

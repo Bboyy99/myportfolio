@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Brandon Portfolio icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <path d="M21 16h12.5c6.2 0 10.5 3.2 10.5 8.7 0 3.9-2.1 6.5-5.5 7.6 4.3 1 6.7 3.9 6.7 8.5 0 6.4-5 9.2-11.6 9.2H21zm11.4 14.1c3.5 0 5.6-1.5 5.6-4.2 0-2.8-2.2-4.1-5.6-4.1h-5.2v8.3zm1.1 13.9c3.7 0 5.9-1.5 5.9-4.4 0-2.8-2.2-4.3-5.9-4.3h-6.3V44z" fill="#fff" />
+</svg>
